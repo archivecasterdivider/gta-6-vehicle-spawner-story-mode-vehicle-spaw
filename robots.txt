@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://archivecasterdivider.github.io/gta-6-vehicle-spawner-story-mode-vehicle-spaw/sitemap.xml
